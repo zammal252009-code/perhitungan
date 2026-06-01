@@ -1,0 +1,139 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.empty {
+  text-align: center;
+  padding: 40px 16px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+  color: #999;
+  font-size: 15px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 18px 22px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  transition: transform 0.15s, box-shadow 0.15s;
+  animation: slideIn 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.info {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 4px;
+}
+
+.meta {
+  font-size: 13px;
+  color: #888;
+}
+
+.complete {
+  background: #dcfce7;
+  border-left: 4px solid #22c55e;
+}
+
+.complete .meta {
+  color: #166534;
+}
+
+.progressArea {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.progressText {
+  font-size: 15px;
+  font-weight: 700;
+  color: #4f46e5;
+  min-width: 70px;
+  text-align: center;
+}
+
+.complete .progressText {
+  color: #22c55e;
+}
+
+.btn {
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 50%;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, transform 0.15s;
+  line-height: 1;
+}
+
+.btn:active {
+  transform: scale(0.92);
+}
+
+.btnPlus {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.btnPlus:hover {
+  background: #bfdbfe;
+}
+
+.btnMinus {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.btnMinus:hover {
+  background: #fecaca;
+}
+
+.btnDelete {
+  background: transparent;
+  color: #d1d5db;
+  font-size: 18px;
+  width: 32px;
+  height: 32px;
+}
+
+.btnDelete:hover {
+  color: #ef4444;
+  background: #fee2e2;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
